@@ -1,0 +1,13 @@
+{
+  "name": "mermark",
+  "private": true,
+  "scripts": {
+    "postinstall": "mkdir -p vendor && cp node_modules/marked/lib/marked.umd.js node_modules/dompurify/dist/purify.min.js node_modules/mermaid/dist/mermaid.min.js vendor/",
+    "test": "sh test/run.sh"
+  },
+  "dependencies": {
+    "dompurify": "3.5.1",
+    "marked": "18.4.0",
+    "mermaid": "12.4.1"
+  }
+}
